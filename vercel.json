@@ -3,42 +3,42 @@
   "redirects": [
     {
       "source": "/tv.apk",
-      "destination": "https://github.com/burgtv/burgtv-releases/releases/download/v1.4.0/burgtv-1.4.0-release.apk",
+      "destination": "https://github.com/burgtv/burgtv-releases/releases/download/v1.4.1/burgtv-1.4.1-release.apk",
       "permanent": false
     },
     {
       "source": "/tv",
-      "destination": "https://github.com/burgtv/burgtv-releases/releases/download/v1.4.0/burgtv-1.4.0-release.apk",
+      "destination": "https://github.com/burgtv/burgtv-releases/releases/download/v1.4.1/burgtv-1.4.1-release.apk",
       "permanent": false
     },
     {
       "source": "/tv-arm64.apk",
-      "destination": "https://github.com/burgtv/burgtv-releases/releases/download/v1.4.0/burgtv-1.4.0-arm64-v8a-release.apk",
+      "destination": "https://github.com/burgtv/burgtv-releases/releases/download/v1.4.1/burgtv-1.4.1-arm64-v8a-release.apk",
       "permanent": false
     },
     {
       "source": "/tv-armv7.apk",
-      "destination": "https://github.com/burgtv/burgtv-releases/releases/download/v1.4.0/burgtv-1.4.0-armeabi-v7a-release.apk",
+      "destination": "https://github.com/burgtv/burgtv-releases/releases/download/v1.4.1/burgtv-1.4.1-armeabi-v7a-release.apk",
       "permanent": false
     },
     {
       "source": "/mobile.apk",
-      "destination": "https://github.com/burgtv/burgtv-mobile-releases/releases/download/android-v1.3.0/burgtv-mobile-1.3.0-release.apk",
+      "destination": "https://github.com/burgtv/burgtv-mobile-releases/releases/download/android-v1.3.1/burgtv-mobile-1.3.1-release.apk",
       "permanent": false
     },
     {
       "source": "/mobile",
-      "destination": "https://github.com/burgtv/burgtv-mobile-releases/releases/download/android-v1.3.0/burgtv-mobile-1.3.0-release.apk",
+      "destination": "https://github.com/burgtv/burgtv-mobile-releases/releases/download/android-v1.3.1/burgtv-mobile-1.3.1-release.apk",
       "permanent": false
     },
     {
       "source": "/android",
-      "destination": "https://github.com/burgtv/burgtv-mobile-releases/releases/download/android-v1.3.0/burgtv-mobile-1.3.0-release.apk",
+      "destination": "https://github.com/burgtv/burgtv-mobile-releases/releases/download/android-v1.3.1/burgtv-mobile-1.3.1-release.apk",
       "permanent": false
     },
     {
       "source": "/apk",
-      "destination": "https://github.com/burgtv/burgtv-releases/releases/download/v1.4.0/burgtv-1.4.0-release.apk",
+      "destination": "https://github.com/burgtv/burgtv-releases/releases/download/v1.4.1/burgtv-1.4.1-release.apk",
       "permanent": false
     },
     {
