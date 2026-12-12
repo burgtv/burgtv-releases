@@ -1,42 +1,42 @@
 {
-  "version_code": 194,
-  "version_name": "1.4.2",
-  "download_url": "https://github.com/burgtv/burgtv-releases/releases/download/v1.4.2/burgtv-1.4.2-release.apk",
-  "sha256": "d3d4a4d4d77e2311237419ba2faaeb369608a6ba4f9bec2ba145c34c282280e8",
-  "changelog": "All Movies and All Series in every playlist load to the end, even with Parental controls on; the grid counter shows the real number; smoother scrolling. ",
+  "version_code": 195,
+  "version_name": "1.4.3",
+  "download_url": "https://github.com/burgtv/burgtv-releases/releases/download/v1.4.3/burgtv-1.4.3-release.apk",
+  "sha256": "5e955166f7d787622fb9455e1f8b4f23c1097f5a2da98fe1e56fd93b5789e9b9",
+  "changelog": "Continue Watching shows the playlist name when a title is in progress in more playlists; Sync puts your progress in the right playlist; Discover shows all trailers. ",
   "mandatory": false,
   "min_version_code": 1,
   "downloads": {
     "arm64-v8a": {
-      "url": "https://github.com/burgtv/burgtv-releases/releases/download/v1.4.2/burgtv-1.4.2-arm64-v8a-release.apk",
-      "sha256": "1d90d3959284301e42d4c46afbbeb4d94a0f155806098fab31f37889120ca083"
+      "url": "https://github.com/burgtv/burgtv-releases/releases/download/v1.4.3/burgtv-1.4.3-arm64-v8a-release.apk",
+      "sha256": "13851b90a25772d20e25e6a1f5ba31b42ab7b8268ca0d37bae09178a8f5ffba6"
     },
     "armeabi-v7a": {
-      "url": "https://github.com/burgtv/burgtv-releases/releases/download/v1.4.2/burgtv-1.4.2-armeabi-v7a-release.apk",
-      "sha256": "75357a842a01b958c416e0a675e7d3ff5d2ce1bf21a2913e8746f4aa20a02c56"
+      "url": "https://github.com/burgtv/burgtv-releases/releases/download/v1.4.3/burgtv-1.4.3-armeabi-v7a-release.apk",
+      "sha256": "a60395a45a9af60f6cc6ff1716b22c38c1a4fceb6f8ac731421f60e59ad9d265"
     }
   },
   "changelog_i18n": {
-    "it": "Novità della 1.4.2:\n• “Tutti i Film” e “Tutte le Serie” di ogni playlist si caricano fino in fondo, anche con il Controllo genitori attivo\n• Il contatore della griglia mostra il numero vero di titoli\n• Scorrimento più fluido nelle griglie di Film e Serie",
-    "en": "What's new in 1.4.2:\n• “All Movies” and “All Series” in every playlist now load all the way to the end, even with Parental controls on\n• The grid counter shows the real number of titles\n• Smoother scrolling in the Movies and Series grids",
-    "es": "Novedades de la 1.4.2:\n• “Todas las películas” y “Todas las series” de cada lista se cargan hasta el final, también con el Control parental activado\n• El contador de la cuadrícula muestra el número real de títulos\n• Desplazamiento más fluido en las cuadrículas de Películas y Series",
-    "fr": "Nouveautés de la 1.4.2 :\n• « Tous les films » et « Toutes les séries » de chaque playlist se chargent jusqu'au bout, même avec le Contrôle parental activé\n• Le compteur de la grille affiche le vrai nombre de titres\n• Défilement plus fluide dans les grilles de Films et Séries",
-    "de": "Neu in 1.4.2:\n• „Alle Filme“ und „Alle Serien“ jeder Playlist werden bis zum Ende geladen, auch mit aktiver Kindersicherung\n• Der Zähler im Raster zeigt die tatsächliche Anzahl der Titel\n• Flüssigeres Scrollen in den Rastern für Filme und Serien",
-    "pt-BR": "Novidades da 1.4.2:\n• “Todos os Filmes” e “Todas as Séries” de cada playlist carregam até o fim, mesmo com o Controle parental ativado\n• O contador da grade mostra o número real de títulos\n• Rolagem mais fluida nas grades de Filmes e Séries",
-    "nl": "Nieuw in 1.4.2:\n• ‘Alle Films’ en ‘Alle Series’ van elke playlist laden helemaal tot het einde, ook met Ouderlijk toezicht aan\n• De teller van het raster toont het echte aantal titels\n• Vloeiender scrollen in de rasters van Films en Series",
-    "pl": "Nowości w 1.4.2:\n• „Wszystkie filmy” i „Wszystkie seriale” z każdej playlisty wczytują się do końca, także z włączoną Kontrolą rodzicielską\n• Licznik siatki pokazuje prawdziwą liczbę tytułów\n• Płynniejsze przewijanie siatek Filmów i Seriali",
-    "tr": "1.4.2 sürümündeki yenilikler:\n• Her listedeki “Tüm Filmler” ve “Tüm Diziler” sonuna kadar yükleniyor, Ebeveyn denetimi açıkken bile\n• Izgaradaki sayaç gerçek başlık sayısını gösteriyor\n• Film ve Dizi ızgaralarında daha akıcı kaydırma",
-    "ar": "الجديد في الإصدار 1.4.2:\n• يتم تحميل «جميع الأفلام» و«جميع المسلسلات» في كل قائمة حتى النهاية، حتى مع تفعيل الرقابة الأبوية\n• يعرض عدّاد الشبكة العدد الحقيقي للعناوين\n• تمرير أكثر سلاسة في شبكات الأفلام والمسلسلات",
-    "zh-CN": "1.4.2 新功能：\n• 每个播放列表的「所有电影」和「所有剧集」都能加载到最后，即使开启了家长控制\n• 网格计数器显示真实的标题数量\n• 电影和剧集网格滚动更流畅",
-    "ru": "Что нового в 1.4.2:\n• «Все фильмы» и «Все сериалы» каждого плейлиста загружаются до конца, даже с включённым Родительским контролем\n• Счётчик сетки показывает настоящее число названий\n• Более плавная прокрутка в сетках фильмов и сериалов",
-    "sq": "Të reja në 1.4.2:\n• “Të gjithë filmat” dhe “Të gjitha serialet” e çdo liste ngarkohen deri në fund, edhe me Kontrollin prindëror aktiv\n• Numëruesi i rrjetës tregon numrin e vërtetë të titujve\n• Lëvizje më e rrjedhshme në rrjetat e Filmave dhe Serialeve",
-    "bg": "Новото във 1.4.2:\n• „Всички филми“ и „Всички сериали“ на всеки плейлист се зареждат докрай, дори с включен Родителски контрол\n• Броячът на мрежата показва истинския брой заглавия\n• По-плавно превъртане в мрежите с филми и сериали",
-    "cs": "Novinky ve verzi 1.4.2:\n• „Všechny filmy“ a „Všechny seriály“ každého playlistu se načtou až do konce, i se zapnutou Rodičovskou kontrolou\n• Počítadlo mřížky ukazuje skutečný počet titulů\n• Plynulejší posouvání v mřížkách filmů a seriálů",
-    "hr": "Novosti u 1.4.2:\n• „Svi filmovi” i „Sve serije” svake liste učitavaju se do kraja, i s uključenim Roditeljskim nadzorom\n• Brojač mreže prikazuje stvarni broj naslova\n• Glađe pomicanje u mrežama filmova i serija",
-    "hu": "Az 1.4.2 újdonságai:\n• Minden lejátszási lista „Összes film” és „Összes sorozat” nézete a végéig betöltődik, bekapcsolt Szülői felügyelettel is\n• A rács számlálója a címek valódi számát mutatja\n• Gördülékenyebb görgetés a filmek és sorozatok rácsában",
-    "ja": "1.4.2 の新機能：\n• 各プレイリストの「すべての映画」と「すべてのシリーズ」が、ペアレンタルコントロールがオンでも最後まで読み込まれます\n• グリッドのカウンターが実際のタイトル数を表示します\n• 映画とシリーズのグリッドのスクロールがよりスムーズに",
-    "ko": "1.4.2 새로운 기능:\n• 모든 재생목록의 ‘모든 영화’와 ‘모든 시리즈’가 자녀 보호를 켠 상태에서도 끝까지 불러와집니다\n• 그리드 카운터에 실제 타이틀 수가 표시됩니다\n• 영화와 시리즈 그리드의 스크롤이 더 부드러워졌습니다",
-    "ro": "Noutăți în 1.4.2:\n• „Toate filmele” și „Toate serialele” din fiecare playlist se încarcă până la capăt, chiar și cu Controlul parental activ\n• Contorul grilei arată numărul real de titluri\n• Derulare mai fluidă în grilele de Filme și Seriale",
-    "sr": "Новости у 1.4.2:\n• „Сви филмови” и „Све серије” сваке листе учитавају се до краја, и са укљученом Родитељском контролом\n• Бројач мреже приказује прави број наслова\n• Глаткије померање у мрежама филмова и серија"
+    "it": "Novità della 1.4.3:\n• “Continua a guardare”: se stai guardando lo stesso titolo da più playlist, sulla locandina compare il nome della playlist\n• Con la Sincronizzazione, il punto in cui eri arrivato su un altro dispositivo si ritrova nella playlist giusta, anche se più playlist hanno gli stessi titoli\n• In Scopri, la scheda di un film o di una serie mostra tutti i trailer, come la scheda completa",
+    "en": "What's new in 1.4.3:\n• “Continue Watching”: if you are watching the same title from more than one playlist, the poster shows the playlist name\n• With Sync, the point you reached on another device now lands in the right playlist, even when several playlists have the same titles\n• In Discover, the card of a movie or series shows all its trailers, just like the full details page",
+    "es": "Novedades de la 1.4.3:\n• “Seguir Viendo”: si ves el mismo título desde varias listas, el póster muestra el nombre de la lista\n• Con la Sincronización, el punto al que llegaste en otro dispositivo aparece en la lista correcta, aunque varias listas tengan los mismos títulos\n• En Descubrir, la ficha de una película o serie muestra todos los tráilers, como la ficha completa",
+    "fr": "Nouveautés de la 1.4.3 :\n• « Continuer à regarder » : si vous regardez le même titre depuis plusieurs playlists, l'affiche indique le nom de la playlist\n• Avec la Synchronisation, l'endroit où vous vous êtes arrêté sur un autre appareil se retrouve dans la bonne playlist, même si plusieurs playlists ont les mêmes titres\n• Dans Découvrir, la fiche d'un film ou d'une série affiche toutes les bandes-annonces, comme la fiche complète",
+    "de": "Neu in 1.4.3:\n• „Weiterschauen“: Läuft derselbe Titel aus mehreren Playlists, zeigt das Poster den Namen der Playlist\n• Mit der Synchronisierung landet die Stelle, an der du auf einem anderen Gerät warst, in der richtigen Playlist, auch wenn mehrere Playlists dieselben Titel haben\n• In Entdecken zeigt die Karte eines Films oder einer Serie alle Trailer, wie die vollständige Detailseite",
+    "pt-BR": "Novidades da 1.4.3:\n• “Continuar Assistindo”: se você assiste ao mesmo título em mais de uma playlist, o pôster mostra o nome da playlist\n• Com a Sincronização, o ponto em que você parou em outro dispositivo aparece na playlist certa, mesmo quando várias playlists têm os mesmos títulos\n• Em Descobrir, a ficha de um filme ou série mostra todos os trailers, como a ficha completa",
+    "nl": "Nieuw in 1.4.3:\n• ‘Verder Kijken’: kijk je dezelfde titel vanuit meer playlists, dan toont de poster de naam van de playlist\n• Met Synchronisatie komt het punt waar je op een ander apparaat was in de juiste playlist terecht, ook als meerdere playlists dezelfde titels hebben\n• In Ontdekken toont de kaart van een film of serie alle trailers, net als de volledige detailpagina",
+    "pl": "Nowości w 1.4.3:\n• „Kontynuuj oglądanie”: jeśli oglądasz ten sam tytuł z kilku playlist, na plakacie widać nazwę playlisty\n• Dzięki Synchronizacji miejsce, w którym skończyłeś na innym urządzeniu, trafia do właściwej playlisty, nawet gdy kilka playlist ma te same tytuły\n• W Odkrywaj karta filmu lub serialu pokazuje wszystkie zwiastuny, tak jak pełna karta",
+    "tr": "1.4.3 sürümündeki yenilikler:\n• “İzlemeye Devam Et”: aynı başlığı birden fazla listeden izliyorsanız, afişte listenin adı görünür\n• Senkronizasyon ile başka bir cihazda kaldığınız yer, birden fazla liste aynı başlıklara sahip olsa bile doğru listede bulunur\n• Keşfet bölümünde bir film veya dizinin kartı, tam ayrıntı sayfası gibi tüm fragmanları gösterir",
+    "ar": "الجديد في الإصدار 1.4.3:\n• «متابعة المشاهدة»: إذا كنت تشاهد العنوان نفسه من أكثر من قائمة، يظهر اسم القائمة على الملصق\n• مع المزامنة، تجد النقطة التي وصلت إليها على جهاز آخر في القائمة الصحيحة، حتى عندما تحتوي عدة قوائم على العناوين نفسها\n• في اكتشف، تعرض بطاقة الفيلم أو المسلسل جميع المقاطع الدعائية، مثل صفحة التفاصيل الكاملة",
+    "zh-CN": "1.4.3 新功能：\n• 「继续观看」：如果你在多个播放列表中观看同一部作品，海报上会显示播放列表名称\n• 开启同步后，你在其他设备上看到的位置会回到正确的播放列表，即使多个播放列表有相同的作品\n• 在「发现」中，电影或剧集的卡片会显示所有预告片，与完整详情页相同",
+    "ru": "Что нового в 1.4.3:\n• «Продолжить просмотр»: если вы смотрите одно и то же название из нескольких плейлистов, на постере видно имя плейлиста\n• С Синхронизацией место, где вы остановились на другом устройстве, попадает в нужный плейлист, даже если в нескольких плейлистах одинаковые названия\n• В разделе «Обзор» карточка фильма или сериала показывает все трейлеры, как полная карточка",
+    "sq": "Të reja në 1.4.3:\n• “Vazhdo shikimin”: nëse po shikon të njëjtin titull nga më shumë se një listë, në poster shfaqet emri i listës\n• Me Sinkronizimin, pika ku arrite në një pajisje tjetër gjendet në listën e duhur, edhe kur disa lista kanë të njëjtët tituj\n• Te Zbulo, karta e një filmi ose seriali tregon të gjithë trailerët, si karta e plotë",
+    "bg": "Новото във 1.4.3:\n• „Продължи гледането“: ако гледате едно и също заглавие от няколко плейлиста, на плаката се вижда името на плейлиста\n• Със Синхронизацията мястото, до което сте стигнали на друго устройство, попада в правилния плейлист, дори когато няколко плейлиста имат едни и същи заглавия\n• В „Открий“ картата на филм или сериал показва всички трейлъри, както пълната карта",
+    "cs": "Novinky ve verzi 1.4.3:\n• „Pokračovat ve sledování“: když sledujete stejný titul z více playlistů, na plakátu se zobrazí název playlistu\n• Se Synchronizací se místo, kde jste skončili na jiném zařízení, objeví ve správném playlistu, i když více playlistů má stejné tituly\n• V sekci Objevovat karta filmu nebo seriálu ukazuje všechny trailery, stejně jako úplná karta",
+    "hr": "Novosti u 1.4.3:\n• „Nastavi gledati”: ako isti naslov gledate iz više lista, na posteru se prikazuje naziv liste\n• Uz Sinkronizaciju mjesto do kojeg ste stigli na drugom uređaju nalazi se u pravoj listi, čak i kada više lista ima iste naslove\n• U Otkrij kartica filma ili serije prikazuje sve najave, kao i potpuna kartica",
+    "hu": "Az 1.4.3 újdonságai:\n• „Megtekintés folytatása”: ha ugyanazt a címet több lejátszási listából nézed, a poszteren megjelenik a lista neve\n• A Szinkronizálással a másik eszközön elért pont a megfelelő listába kerül, akkor is, ha több listában ugyanazok a címek vannak\n• A Felfedezés részben egy film vagy sorozat kártyája az összes előzetest mutatja, ahogy a teljes adatlap",
+    "ja": "1.4.3 の新機能：\n• 「視聴を再開」：同じタイトルを複数のプレイリストで視聴している場合、ポスターにプレイリスト名が表示されます\n• 同期を使うと、別のデバイスで見ていた位置が正しいプレイリストに戻ります。複数のプレイリストに同じタイトルがあっても大丈夫です\n• 「発見」で映画やシリーズのカードに、詳細ページと同じくすべての予告編が表示されます",
+    "ko": "1.4.3 새로운 기능:\n• ‘이어서 시청’: 같은 작품을 여러 재생목록에서 보고 있으면 포스터에 재생목록 이름이 표시됩니다\n• 동기화를 사용하면 다른 기기에서 보던 위치가 올바른 재생목록으로 돌아옵니다. 여러 재생목록에 같은 작품이 있어도 마찬가지입니다\n• ‘둘러보기’에서 영화나 시리즈 카드에 전체 상세 페이지처럼 모든 예고편이 표시됩니다",
+    "ro": "Noutăți în 1.4.3:\n• „Continuă vizionarea”: dacă urmărești același titlu din mai multe playlisturi, pe afiș apare numele playlistului\n• Cu Sincronizarea, punctul la care ai ajuns pe alt dispozitiv se regăsește în playlistul potrivit, chiar dacă mai multe playlisturi au aceleași titluri\n• În Descoperă, fișa unui film sau serial arată toate trailerele, la fel ca fișa completă",
+    "sr": "Новости у 1.4.3:\n• „Настави гледање”: ако исти наслов гледате из више листа, на постеру се приказује назив листе\n• Уз Синхронизацију место до којег сте стигли на другом уређају налази се у правој листи, чак и када више листа има исте наслове\n• У Откриј картица филма или серије приказује све трејлере, као и потпуна картица"
   }
 }
