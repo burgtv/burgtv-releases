@@ -22,6 +22,7 @@ for (const [l, d] of Object.entries(DICT)) {
   if (miss.length || extra.length) throw new Error(`${l}: mancano ${miss} / in piu' ${extra}`);
   for (const [k, v] of Object.entries(d)) {
     if (/APKPure/i.test(v)) throw new Error(`${l}.${k}: APKPure non e' un canale ufficiale`);
+    if (/10\D{0,4}(nov|kas|lis|ноя|нояб|نوفمبر)\S*\D{0,5}2026|november 10,? 2026/i.test(v)) throw new Error(`${l}.${k}: promozione finita il 10 novembre 2026`);
     if (l === 'ar' && /بريميوم/.test(v)) throw new Error(`ar.${k}: Premium va in caratteri latini`);
   }
 }
@@ -105,10 +106,10 @@ const ld = [
     '@context': 'https://schema.org', '@type': 'MobileApplication', '@id': 'https://burgtv.com/#app-android',
     name: 'BurgTV for Android phones and tablets', applicationCategory: 'MultimediaApplication', operatingSystem: 'Android',
     softwareVersion: mobVer, downloadUrl: 'https://download.burgtv.com/mobile.apk', installUrl: 'https://download.burgtv.com/',
-    // Stesse regole Gratis/Premium della TV; limiti attivi dal 10/11/2026 (fino ad allora tutto incluso);
+    // Stesse regole Gratis/Premium della TV;
     // la licenza del sito vale su 5 dispositivi in totale tra TV e Android.
     offers: [
-      { '@type': 'Offer', name: 'Free (all features included until 2026-11-10, then the same limits as the TV)', price: '0', priceCurrency: 'CHF' },
+      { '@type': 'Offer', name: 'Free', price: '0', priceCurrency: 'CHF' },
       { '@type': 'Offer', name: 'Premium yearly (7 days free), 5 devices across TV and Android', price: '8.90', priceCurrency: 'CHF', url: 'https://app.burgtv.com/register.html' },
       { '@type': 'Offer', name: 'Premium lifetime, 5 devices across TV and Android', price: '25.90', priceCurrency: 'CHF', url: 'https://app.burgtv.com/register.html' },
     ],
